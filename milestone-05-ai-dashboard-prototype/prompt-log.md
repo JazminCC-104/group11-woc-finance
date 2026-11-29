@@ -124,7 +124,7 @@
 
 ## Testing
 
-ChatGPT noted it could not browser-test the interactive features, so we used Claude to run automated browser tests on Draft 3. Results:
+ChatGPT noted it could not browser-test the interactive features, so our team tested Draft 3 in Chrome and confirmed the results with automated browser tests in Claude. Results:
 
 
 - Form rejects blank and non-positive values; valid request adds a row with ROI and payback

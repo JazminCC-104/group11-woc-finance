@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wasatch Outfitters Collective | Capital Investment Dashboard</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;color:#25382e;background:#f5f5ef;line-height:1.6}header{background:#193c30;color:white}nav{max-width:1100px;margin:auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}nav a{color:white;text-decoration:none;margin-right:16px}nav a:hover{text-decoration:underline}.hero{background:#285442;color:white;padding:65px 24px}.wrap{max-width:1100px;margin:auto}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:12px 0}.hero p{max-width:760px}.tag{font-size:13px;letter-spacing:2px;text-transform:uppercase}main{padding:24px}section{margin:32px auto 48px;scroll-margin-top:20px}h2{line-height:1.2}h3{margin-top:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.panel{background:white;border:1px solid #d9e0d8;border-radius:8px;padding:22px}.steps{padding-left:24px}.steps li{padding:12px 8px;border-bottom:1px solid #d9e0d8}.warning{background:#eee5d2;border-left:4px solid #a77c38;padding:20px}footer{background:#193c30;color:white;padding:24px;text-align:center}a:focus-visible{outline:3px solid #d4b56c;outline-offset:4px}
+
+form .grid{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}label{display:block;font-weight:bold}input,select,button{font:inherit}input,select{display:block;width:100%;padding:10px;border:1px solid #879b90;border-radius:5px;background:white;color:#25382e}button{background:#285442;color:white;border:0;border-radius:5px;padding:10px 18px;cursor:pointer;font-weight:bold}button:hover{background:#193c30}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a77c38;outline-offset:2px}.actions{margin-top:20px}.table-scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #d9e0d8;white-space:nowrap}th{background:#193c30;color:white}th button{padding:4px 8px;background:transparent;border:1px solid #9cb8a8}tr.negative{background:#fce5e5;color:#8b2020}td.num{text-align:right;font-variant-numeric:tabular-nums}.note{font-size:14px;color:#475c50}#result:not(:empty){margin-top:16px;padding:12px;background:#e8f0e9;border-radius:5px}
+button:disabled{background:#a4ada7;cursor:not-allowed}.checks{margin:18px 0}.checks label{margin:10px 0}.checks input{display:inline;width:auto;margin-right:8px}.bartrack{position:relative;height:24px;background:#eef1ed;border-radius:3px}.bartrack:after{content:'';position:absolute;left:50%;height:100%;border-left:1px solid #67786e}.bar{position:absolute;height:100%;background:#39785b;border-radius:3px}.bar.loss{background:#b74646}.chartrow{margin:14px 0}.chartlabel{display:flex;justify-content:space-between;gap:8px;font-size:14px}.axis{display:flex;justify-content:space-between;font-size:12px;color:#475c50}</style>
+</head>
+<body>
+<!-- Navigation -->
+<header><nav aria-label="Main navigation"><strong>WOC | Wasatch Outfitters Collective</strong><div><a href="#home">Home</a><a href="#process">Process</a><a href="#people">Team</a><a href="#issues">Challenges</a><a href="#request">New Request</a><a href="#comparison">Compare Assets</a><a href="#approval">Approval</a><a href="#dashboard">Dashboard</a></div></nav><nav aria-label="Website versions"><div>Website versions: <a href="index_v1.html">Draft 1</a> <a href="index_v2.html">Draft 2</a> <a href="index_v3.html" aria-current="page" style="text-decoration:underline;font-weight:bold">Draft 3</a></div></nav></header>
+<!-- Introduction -->
+<div class="hero" id="home"><div class="wrap"><div class="tag">Draft 3 · Approval & analytics</div><h1>Capital Purchase Process</h1><p>Wasatch Outfitters Collective (WOC) is a fictional outdoor retail and rental company serving three Utah locations. Explore WOC’s existing purchasing workflow and four proposed tools for more consistent capital investment decisions.</p></div></div>
+<main class="wrap">
+<!-- Store locations -->
+<section><h2>Our three stores</h2><div class="grid"><article class="panel"><h3>Downtown SLC</h3><p>Outdoor retail and rental equipment.</p></article><article class="panel"><h3>Sandy</h3><p>Outdoor gear and rental services.</p></article><article class="panel"><h3>Park City</h3><p>Mountain sports equipment and rentals.</p></article></div></section>
+<!-- Existing workflow, without proposed improvements -->
+<section id="process"><h2>How capital purchases work today</h2><p>Capital purchases include e-bikes, premium skis and rental equipment upgrades.</p><div class="panel"><ol class="steps"><li><strong>Request equipment.</strong> Store Managers identify equipment needs based primarily on gut feel and personal judgment.</li><li><strong>Record the numbers.</strong> Each of the three stores maintains its own separate spreadsheet.</li><li><strong>Combine the information.</strong> Finance manually merges the three store spreadsheets for review.</li><li><strong>Approve purchases.</strong> Executives make purchasing decisions without a standardized return on investment (ROI) calculation.</li><li><strong>Put equipment into use.</strong> Operations Managers support implementation, but WOC does not track whether purchased assets generate enough returns to pay back their cost.</li></ol></div></section>
+<!-- Stakeholders -->
+<section id="people"><h2>Who is involved?</h2><div class="grid"><article class="panel"><h3>Store Managers</h3><p>Identify equipment needs, submit requests and maintain individual store spreadsheets.</p></article><article class="panel"><h3>Finance Director</h3><p>Oversees the manual consolidation of store financial information for executive review.</p></article><article class="panel"><h3>Executives</h3><p>Review requests and decide which capital purchases to approve.</p></article><article class="panel"><h3>Operations Managers</h3><p>Coordinate the operational use of approved equipment and rental upgrades.</p></article></div></section>
+<!-- Current limitations -->
+<section id="issues"><h2>Current process challenges</h2><div class="warning"><ul><li>Purchase requests rely on intuition rather than consistent financial analysis.</li><li>Three separate spreadsheets create information silos.</li><li>Manual consolidation consumes time and creates opportunities for errors.</li><li>There is no standard ROI method for comparing investments.</li><li>There is no post-purchase tracking to determine whether assets paid back.</li></ul></div><p>The tools below address inconsistent financial analysis and fragmented request information. The approval checklist and dashboard below also support consistent review and portfolio analysis. Actual post-purchase tracking remains outside this prototype.</p></section>
+<!-- Improvement 1: validated capital request form -->
+<section id="request"><h2>1. Capital request form</h2><p>Store Managers can enter a proposed purchase using the same financial inputs across all three stores.</p><form id="capitalForm" class="panel"><div class="grid">
+<div><label for="asset">Asset name</label><input id="asset" required maxlength="100" placeholder="e.g. Premium e-bike fleet"></div>
+<div><label for="store">Store</label><select id="store" required><option value="">Select a store</option><option>Downtown SLC</option><option>Sandy</option><option>Park City</option></select></div>
+<div><label for="type">Asset type</label><select id="type" required><option value="">Select a type</option><option>E-bikes</option><option>Winter sports</option><option>Rental upgrades</option><option>Other equipment</option></select></div><div><label for="cost">Purchase cost ($)</label><input id="cost" type="number" min="0.01" step="0.01" required></div>
+<div><label for="revenue">Expected annual revenue ($)</label><input id="revenue" type="number" min="0.01" step="0.01" required></div>
+<div><label for="maintenance">Annual maintenance cost ($)</label><input id="maintenance" type="number" min="0.01" step="0.01" required></div></div>
+<p class="note">All financial inputs must be positive. First-year ROI = (annual revenue − annual maintenance − purchase cost) ÷ purchase cost × 100. Payback months = purchase cost ÷ (annual revenue − annual maintenance) × 12. No payback is projected when annual net revenue is zero or negative.</p><div class="actions"><button type="submit">Calculate &amp; add request</button></div><div id="result" role="status" aria-live="polite"></div></form></section>
+<!-- Improvement 2: centralized comparison of sample and newly submitted requests -->
+<section id="comparison"><h2>2. Asset comparison</h2><p>Finance and executives can compare projected returns across stores. Select the ROI heading to switch between highest and lowest ROI. Negative ROI rows are highlighted in red.</p><div class="panel"><div class="table-scroll"><table><thead><tr><th scope="col">Asset</th><th scope="col">Store</th><th scope="col">Purchase cost</th><th scope="col">Annual revenue</th><th scope="col">Maintenance</th><th scope="col" id="roiHeader" aria-sort="descending"><button id="sortROI" type="button">ROI % ↓</button></th><th scope="col">Payback (months)</th><th scope="col">Type</th><th scope="col">Status</th></tr></thead><tbody id="assetRows"></tbody></table></div><p class="note">Eight fictional sample requests are included. New requests are added for the current page session only; refreshing restores the sample data. All returns are projections. Approval status is a simulated workflow.</p></div></section>
+<section id="approval"><h2>3. Approval checklist</h2><p>Select a request and confirm the required reviews. Executive sign-off is mandatory for purchases over $2,500.</p><div class="panel"><label for="reviewAsset">Request to review</label><select id="reviewAsset"></select><p id="reviewSummary"></p><div class="checks"><label><input type="checkbox" id="roiCheck"> ROI calculated and confirmed</label><label><input type="checkbox" id="financeCheck"> Finance Director reviewed</label><label><input type="checkbox" id="execCheck"> Executive sign-off <span id="execRule"></span></label></div><button id="approve" disabled>Approve</button><p id="approvalStatus" role="status"></p><p class="note">Checklist confirmations simulate staff review; this prototype does not authenticate users or authorize real purchases.</p></div></section>
+<section id="dashboard"><h2>4. Capital investment dashboard</h2><p>Compare average projected first-year ROI across all requests, including pending and approved assets. Charts update when new requests are added.</p><div class="grid"><article class="panel"><h3>Average ROI by store</h3><div id="storeChart"></div></article><article class="panel"><h3>Average ROI by asset type</h3><div id="typeChart"></div></article></div><p class="note">Simple arithmetic mean of individual asset ROI percentages, not a cost-weighted portfolio return. Negative returns appear in red.</p></section></main>
+<script>
+// Sample capital requests: asset, store, purchase cost, annual revenue, annual maintenance.
+const assets = [
+['E-bike rental fleet','Downtown SLC',24000,36000,4000],
+['Premium ski packages','Park City',18000,30000,2500],
+['Rental tuning station','Sandy',12000,19000,1500],
+['Mountain bike fleet','Sandy',22000,24000,3500],
+['Snowboard rental upgrade','Park City',14000,21000,2000],
+['E-bike charging station','Downtown SLC',9000,8000,1000],
+['Premium boot inventory','Park City',11000,17000,1200],
+['Kayak rental upgrade','Downtown SLC',16000,5000,5500]
+].map(([name,store,cost,revenue,maintenance],i)=>({name,store,cost,revenue,maintenance,type:['E-bikes','Winter sports','Rental upgrades','Other equipment','Winter sports','E-bikes','Winter sports','Rental upgrades'][i]}));
+const roi=a=>(a.revenue-a.maintenance-a.cost)/a.cost*100;
+const payback=a=>a.revenue>a.maintenance?a.cost/(a.revenue-a.maintenance)*12:Infinity;
+const money=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+const months=a=>Number.isFinite(payback(a))?payback(a).toFixed(1):'No payback';
+let descending=true;
+// Render with textContent so user-entered names are never interpreted as HTML.
+function render(){
+ const body=document.getElementById('assetRows');body.replaceChildren();
+ [...assets].sort((a,b)=>descending?roi(b)-roi(a):roi(a)-roi(b)).forEach(a=>{
+ const row=body.insertRow();if(roi(a)<0)row.classList.add('negative');
+ [a.name,a.store,money.format(a.cost),money.format(a.revenue),money.format(a.maintenance),roi(a).toFixed(2)+'%',months(a),a.type,a.approved?'Approved':'Pending'].forEach((value,i)=>{const cell=row.insertCell();cell.textContent=value;if(i>=2)cell.classList.add('num');});
+ });
+ document.getElementById('sortROI').textContent='ROI % '+(descending?'↓':'↑');
+ document.getElementById('roiHeader').setAttribute('aria-sort',descending?'descending':'ascending');
+}
+document.getElementById('sortROI').addEventListener('click',()=>{descending=!descending;render();});
+const form=document.getElementById('capitalForm');
+const assetInput=document.getElementById('asset');
+assetInput.addEventListener('input',()=>assetInput.setCustomValidity(''));
+form.addEventListener('submit',event=>{
+ event.preventDefault();
+ const name=assetInput.value.trim();
+ if(!name){assetInput.setCustomValidity('Enter an asset name.');assetInput.reportValidity();return;}
+ const store=document.getElementById('store').value;
+ const [cost,revenue,maintenance]=['cost','revenue','maintenance'].map(id=>document.getElementById(id).valueAsNumber);
+ if(![cost,revenue,maintenance].every(n=>Number.isFinite(n)&&n>0)||!form.checkValidity()){form.reportValidity();return;}
+ const a={name,store,cost,revenue,maintenance,type:document.getElementById('type').value};
+ if(!Number.isFinite(roi(a))){document.getElementById('result').textContent='Please enter smaller financial values.';return;}
+ assets.push(a);render();refreshReview(assets.length-1);drawCharts();form.reset();
+ document.getElementById('result').textContent=name+' added. Projected ROI: '+roi(a).toFixed(2)+'%. Payback: '+months(a)+(Number.isFinite(payback(a))?' months.':'.');
+});
+// Approval state is kept separately for each request.
+const el=id=>document.getElementById(id);
+const review=el('reviewAsset');
+const checks=['roiCheck','financeCheck','execCheck'];
+function refreshReview(index=0){review.replaceChildren();assets.forEach((a,i)=>{const o=document.createElement('option');o.value=i;o.textContent=a.name+' — '+a.store;review.append(o);});review.value=String(index);syncReview();}
+function selected(){return assets[Number(review.value)];}
+function syncReview(){const a=selected();a.checks??=[false,false,false];el('reviewSummary').textContent=money.format(a.cost)+' | Projected ROI: '+roi(a).toFixed(2)+'%';el('execRule').textContent=a.cost>2500?'(required)':'(not required)';checks.forEach((id,i)=>{el(id).checked=a.checks[i];el(id).disabled=!!a.approved||(i===2&&a.cost<=2500);});updateApproval();}
+function updateApproval(){const a=selected();const ready=Number.isFinite(roi(a))&&a.checks[0]&&a.checks[1]&&(a.cost<=2500||a.checks[2]);el('approve').disabled=!!a.approved||!ready;el('approvalStatus').textContent=a.approved?'Approved':ready?'Ready for approval.':'Pending required checks.';}
+review.addEventListener('change',syncReview);checks.forEach((id,i)=>el(id).addEventListener('change',()=>{selected().checks[i]=el(id).checked;updateApproval();}));el('approve').addEventListener('click',()=>{updateApproval();if(el('approve').disabled)return;selected().approved=true;render();syncReview();});
+function averages(key){const groups=new Map();assets.forEach(a=>{if(!groups.has(a[key]))groups.set(a[key],[]);groups.get(a[key]).push(roi(a));});return [...groups].map(([name,values])=>({name,value:values.reduce((sum,v)=>sum+v/values.length,0),count:values.length}));}
+function drawCharts(){const sets=[['storeChart',averages('store')],['typeChart',averages('type')]];const scale=Math.max(1,...sets.flatMap(([,rows])=>rows.map(r=>Math.abs(r.value))));sets.forEach(([id,rows])=>{const root=el(id);root.replaceChildren();rows.forEach(r=>{const row=document.createElement('div');row.className='chartrow';const label=document.createElement('div');label.className='chartlabel';const name=document.createElement('span');name.textContent=r.name+' ('+r.count+')';const val=document.createElement('strong');val.textContent=r.value.toFixed(2)+'%';label.append(name,val);const track=document.createElement('div');track.className='bartrack';track.setAttribute('aria-hidden','true');const bar=document.createElement('div');bar.className='bar'+(r.value<0?' loss':'');const width=Math.abs(r.value)/scale*50;bar.style.width=width+'%';bar.style.left=(r.value<0?50-width:50)+'%';track.append(bar);row.append(label,track);root.append(row);});const axis=document.createElement('div');axis.className='axis';[(-scale).toFixed(1)+'%','0%',scale.toFixed(1)+'%'].forEach(v=>{const t=document.createElement('span');t.textContent=v;axis.append(t);});root.append(axis);});}
+render();refreshReview();drawCharts();
+</script>
+<footer>Wasatch Outfitters Collective (WOC) · Fictional company · Draft 3</footer>
+</body>
+</html>
